@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>WhatsApp Wrapped 2026</title>
+<meta name="claude:search" content="Slideshow ala Spotify Wrapped berwarna pastel pink yang merangkum statistik chat WhatsApp dua orang sepanjang 2026. Isinya total pesan, siapa yang ngechat duluan, jam paling rame, kata dan emoji favorit, rekor paling lama ga dibales, dan siapa yang lebih bucin. Dibuka di HP dan slide-nya ganti dengan tap. Mirip year in review.">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#5a1f3b;--soft:#8c4b69;--card:rgba(255,255,255,.62);--hot:#ff6f9f;--track:rgba(90,31,59,.14);
@@ -59,7 +60,7 @@ h2{font-size:30px;font-weight:600;line-height:1.15}
 <script>
 const D={total:55321,tot:{I:26744,S:28577},days:323,first:{I:175,S:148},night:{I:1998,S:1836},
 hours:[1661,1134,674,365,765,743,1290,1535,2307,2392,2033,1846,2827,2701,2713,3022,3091,3307,3526,4090,3245,3635,3235,3184],
-w:{I:[["sayang",2487],["okayy",728],["jam",579]],S:[["jam",490],["gatau",384],["anjir",260]]},
+say:95,w:{I:[["sayang",2824],["oke",1022],["wkwk",699]],S:[["wkwk",1119],["gatau",538],["jam",492]]},
 e:{I:[["😭",157],["😔",102],["🤍",95]],S:[["😭",2773],["😔",242],["😊",62]]}};
 const f=n=>n.toLocaleString('id-ID');
 const pct=(a,b)=>Math.round(a/(a+b)*100);
@@ -82,13 +83,13 @@ const S=[
 <div class="chips"><span class="chip">Ishlah 03.59 · 15 Mar</span><span class="chip">Salma 03.59 · 26 Feb</span></div>
 <p class="sub">Beda tipis banget, Ishlah menang 3 detik. Chat jam 00.00–04.00: Ishlah ${f(D.night.I)}, Salma ${f(D.night.S)}.</p>`,
 `<h2>Kata dan emoji favorit</h2><div class="cards">${['I','S'].map(k=>`<div class="card"><span class="n">${k=='I'?'Ishlah':'Salma'}</span><span class="w">${D.w[k][0][0]}</span><small>${f(D.w[k][0][1])}× · lalu ${D.w[k][1][0]}, ${D.w[k][2][0]}</small><span class="e">${D.e[k][0][0]}</span><small>${f(D.e[k][0][1])}× · lalu ${D.e[k][1][0]} ${D.e[k][2][0]}</small></div>`).join('')}</div>
-<p class="sub">Kata umum seperti “yang”, “di”, “aku” nggak dihitung.</p>`,
+<p class="sub">Kata umum seperti “yang”, “di”, “aku” nggak dihitung. Ejaan mirip digabung: sayangg dan sayangku masuk “sayang”, semua jenis tawa masuk “wkwk”.</p>`,
 `<p class="k">Rekor paling lama ga dibales</p><div class="big" data-n="59.2" data-d="1">0</div><p class="lead">jam, Ishlah nunggu Salma bales</p>
 <p class="sub">Pesan Ishlah 9 Apr jam 04.59 baru dibales 11 Apr jam 16.12.</p>
 <div class="card"><span class="n">Rekor Salma</span><span class="w">51,5 jam</span><small>Nunggu balesan Ishlah dari 24 Okt jam 15.09 sampai 26 Okt jam 18.40.</small></div>
 <p class="sub">Tapi biasanya, kalian bales dalam sekitar 12 detik. Dua-duanya sama.</p>`,
 `<p class="k">Yang lebih bucin</p><div class="win">Ishlah</div><p class="lead">Menang di 4 angka:</p>
-<ul class="list"><li>Duluan ngechat ${D.first.I} hari vs ${D.first.S}</li><li>Chat lewat tengah malem ${f(D.night.I)}× vs ${f(D.night.S)}×</li><li>Kata favoritnya “sayang”, ${f(D.w.I[0][1])}×</li><li>Rela nunggu balesan sampai 59,2 jam</li></ul>
+<ul class="list"><li>Duluan ngechat ${D.first.I} hari vs ${D.first.S}</li><li>Chat lewat tengah malem ${f(D.night.I)}× vs ${f(D.night.S)}×</li><li>Bilang “sayang” ${f(D.w.I[0][1])}× vs ${f(D.say)}×</li><li>Rela nunggu balesan sampai 59,2 jam</li></ul>
 <p class="sub">Salma menang di jumlah pesan (${f(D.tot.S)}) dan ${D.e.S[0][0]} sebanyak ${f(D.e.S[0][1])}×. Kecepatan bales seri.</p>
 <button class="btn" id="again">Ulangi dari awal</button><p class="sub">Isi chat nggak ditampilin, cuma angka, kata, dan emoji.</p>`];
 const stage=document.getElementById('stage'),prog=document.getElementById('prog');
